@@ -9,20 +9,20 @@ user-agent: zhivaya-stal-status
 sites:
   - name: Сайт
     slug: site
-    url: https://stal.neuroimpuls.ru/
+    url: https://stalchat.ru/
     # Сервис переименован в «СтальЧат» 2026-11-05: название есть и в заголовке, и в шапке страницы
     __dangerous__body_down_if_text_missing: СтальЧат
   - name: API
     slug: api
-    url: https://stal.neuroimpuls.ru/api/health
+    url: https://stalchat.ru/api/health
     __dangerous__body_down_if_text_missing: '"status":"ok"'
   - name: Готовность — база, очередь, воркер
     slug: ready
-    url: https://stal.neuroimpuls.ru/api/ready
+    url: https://stalchat.ru/api/ready
     __dangerous__body_down_if_text_missing: '"status":"ok"'
   - name: API из России
     slug: api-russia
-    url: https://stal.neuroimpuls.ru/api/health
+    url: https://stalchat.ru/api/health
     type: globalping
     location: Russia
     globalpingTimeout: 30

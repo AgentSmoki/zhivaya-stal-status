@@ -1,7 +1,7 @@
 url: https://stalchat.ru/api/health
-status: up
-code: 200
-responseTime: 195
-lastUpdated: 2026-12-20T01:39:50.196Z
+status: down
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-20T20:25:46.688Z
 startTime: 2026-11-02T18:36:48.544Z
 generator: Upptime <https://github.com/upptime/upptime>

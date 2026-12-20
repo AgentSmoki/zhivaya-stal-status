@@ -4,19 +4,20 @@
     "url": "https://stalchat.ru/",
     "icon": "https://icons.duckduckgo.com/ip3/stalchat.ru.ico",
     "slug": "site",
-    "status": "up",
-    "uptime": "99.83%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.83%",
+    "status": "down",
+    "uptime": "99.82%",
+    "uptimeDay": "99.22%",
+    "uptimeWeek": "99.89%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.82%",
     "time": 808,
     "timeDay": 818,
-    "timeWeek": 801,
+    "timeWeek": 827,
     "timeMonth": 799,
     "timeYear": 808,
     "dailyMinutesDown": {
-      "2026-11-05": 114
+      "2026-11-05": 114,
+      "2026-12-20": 11
     }
   },
   {
@@ -24,37 +25,40 @@
     "url": "https://stalchat.ru/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/stalchat.ru.ico",
     "slug": "api",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.99%",
+    "uptimeDay": "99.56%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 585,
     "timeDay": 625,
-    "timeWeek": 660,
+    "timeWeek": 683,
     "timeMonth": 577,
     "timeYear": 585,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 6
+    }
   },
   {
     "name": "Готовность — база, очередь, воркер",
     "url": "https://stalchat.ru/api/ready",
     "icon": "https://icons.duckduckgo.com/ip3/stalchat.ru.ico",
     "slug": "ready",
-    "status": "up",
-    "uptime": "98.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "98.70%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.68%",
+    "uptimeYear": "98.70%",
     "time": 600,
     "timeDay": 726,
-    "timeWeek": 629,
+    "timeWeek": 652,
     "timeMonth": 599,
     "timeYear": 600,
     "dailyMinutesDown": {
-      "2026-11-18": 901
+      "2026-11-18": 901,
+      "2026-12-20": 1
     }
   },
   {
@@ -62,17 +66,19 @@
     "url": "https://stalchat.ru/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/stalchat.ru.ico",
     "slug": "api-russia",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 197,
     "timeDay": 195,
-    "timeWeek": 189,
+    "timeWeek": 192,
     "timeMonth": 175,
     "timeYear": 197,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-20": 0
+    }
   }
 ]

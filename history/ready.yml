@@ -1,7 +1,7 @@
 url: https://stalchat.ru/api/ready
-status: down
-code: 503
-responseTime: 656
-lastUpdated: 2026-12-27T02:14:13.677Z
+status: up
+code: 200
+responseTime: 737
+lastUpdated: 2026-12-27T14:51:05.643Z
 startTime: 2026-11-02T18:36:47.997Z
 generator: Upptime <https://github.com/upptime/upptime>
